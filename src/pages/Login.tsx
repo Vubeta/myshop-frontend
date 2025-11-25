@@ -11,6 +11,7 @@ export default function Login() {
         try {
             const res = await axiosClient.post("/auth/login", { username, password });
             localStorage.setItem("token", res.data.token);
+            localStorage.setItem("role", res.data.role);
             navigate("/admin");
         } catch (err) {
             alert("Sai thông tin!");

@@ -30,7 +30,7 @@ export default function AdminDashboard() {
         <div className="p-6">
             <div className="flex justify-between mb-4">
                 <h1 className="text-xl font-bold">Quản lý sản phẩm</h1>
-                <Link to="/admin/add" className="bg-green-500 text-white px-4 py-2 rounded">
+                <Link to="/admin/products/add" className="bg-green-500 text-white px-4 py-2 rounded">
                     + Thêm sản phẩm
                 </Link>
             </div>
